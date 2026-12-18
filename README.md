@@ -1,17 +1,3 @@
----
-title: GraphRAG vs Flat RAG Benchmark
-emoji: 🕸️
-colorFrom: green
-colorTo: purple
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: Multi-hop QA benchmark showing where flat RAG fails
-python_version: "3.10"
----
-
 # GraphRAG Versus Flat RAG
 
 Benchmark comparing graph traversal retrieval with flat vector retrieval on multi hop questions.
